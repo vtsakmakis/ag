@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Προϊόντα - Αγερείδης Οικογενειακή Φάρμα</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="./images/540790802_1535591407849912_5154522131810460954_n-removebg-preview.png" class="logo">
+                </a>
+                <span class="logo-text">Αγερείδης Οικογενειακή Φάρμα</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Αρχική</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link active">Προϊόντα</a>
+                </li>
+                <li class="nav-item">
+                    <a href="traceability.html" class="nav-link">Ανιχνευσιμότητα</a>
+                </li>
+                <li class="nav-item">
+                    <a href="certifications.html" class="nav-link">Πιστοποιήσεις</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link">Γκαλερί</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Επικοινωνία</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Premium Products Hero -->
+    <section class="products-hero">
+        <div class="container">
+            <div class="hero-inner">
+                <div class="hero-badge">Premium Quality</div>
+                <h1 class="hero-title">Προϊοντική Γκάμα <span class="accent">Αριστείας</span></h1>
+                <p class="hero-sub">Εξειδικευμένες ποικιλίες πατάτας και κρεμμυδιού με πιστοποιημένη ποιότητα και σταθερή διαθεσιμότητα.</p>
+            </div>
+        </div>
+        <div class="products-hero-bg" aria-hidden="true"></div>
+    </section>
+
+    <!-- Product Categories Filter -->
+    <section class="product-filter">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">Όλα τα Προϊόντα</button>
+                <button class="filter-tab" data-category="potatoes">🥔 Πατάτες</button>
+                <button class="filter-tab" data-category="onions">🧅 Κρεμμύδια</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Showcase -->
+    <section class="products-showcase" id="products-showcase">
+        <div class="container">
+            <!-- Potatoes Category -->
+            <div class="product-category" data-category="potatoes">
+                <div class="category-header">
+                    <div class="category-icon">🥔</div>
+                    <div class="category-info">
+                        <h2>Πατάτες</h2>
+                        <p>Επιλεγμένες ποικιλίες με σταθερή υφή και γεύση, ιδανικές για επαγγελματική κουζίνα</p>
+                        <div class="category-badges">
+                            <span class="badge">Κατηγορία I</span>
+                            <span class="badge">Καλιμπράρισμα</span>
+                            <span class="badge">Ελληνικής Παραγωγής</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <div class="product-card premium">
+                        <div class="product-image">
+                            <div class="product-visual potatoes-variant-1">
+                                <div class="product-icon">🥔</div>
+                            </div>
+                            <div class="product-badges">
+                                <span class="product-badge premium">Premium</span>
+                                <span class="product-badge organic">Βιολογική</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-header">
+                                <h3>NOΧΑ</h3>
+                                <span class="product-tag">Για τηγάνισμα</span>
+                            </div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Χρώμα σάρκας:</span>
+                                    <span class="spec-value">Κίτρινο</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Άμυλο:</span>
+                                    <span class="spec-value">Υψηλό</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Υφή:</span>
+                                    <span class="spec-value">Τραγανή</span>
+                                </div>
+                            </div>
+                            <div class="product-packages">
+                                <h4>Διαθέσιμες Συσκευασίες:</h4>
+                                <div class="packages-grid">
+                                    <div class="package-item">
+                                        <span class="package-size">5kg</span>
+                                        <span class="package-type">Σακί</span>
+                                    </div>
+                                    <div class="package-item">
+                                        <span class="package-size">10kg</span>
+                                        <span class="package-type">Σακί</span>
+                                    </div>
+                                    <div class="package-item">
+                                        <span class="package-size">25kg</span>
+                                        <span class="package-type">Σακί</span>
+                                    </div>
+                                    <div class="package-item special">
+                                        <span class="package-size">Private Label</span>
+                                        <span class="package-type">Διαθέσιμο</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-primary" onclick="openQuoteModal('NOΧΑ')">Ζητήστε Προσφορά</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="product-visual potatoes-variant-2">
+                                <div class="product-icon">🥔</div>
+                            </div>
+                            <div class="product-badges">
+                                <span class="product-badge popular">Δημοφιλής</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-header">
+                                <h3>Σποντάνα</h3>
+                                <span class="product-tag">Για βράσιμο</span>
+                            </div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Χρώμα σάρκας:</span>
+                                    <span class="spec-value">Λευκό</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Άμυλο:</span>
+                                    <span class="spec-value">Χαμηλό</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Υφή:</span>
+                                    <span class="spec-value">Σφιχτή</span>
+                                </div>
+                            </div>
+                            <div class="product-packages">
+                                <h4>Διαθέσιμες Συσκευασίες:</h4>
+                                <div class="packages-grid">
+                                    <div class="package-item">
+                                        <span class="package-size">5kg</span>
+                                        <span class="package-type">Σακί</span>
+                                    </div>
+                                    <div class="package-item">
+                                        <span class="package-size">10kg</span>
+                                        <span class="package-type">Σακί</span>
+                                    </div>
+                                    <div class="package-item">
+                                        <span class="package-size">5kg</span>
+                                        <span class="package-type">Πλέγμα</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-primary" onclick="openQuoteModal('Σποντάνα')">Ζητήστε Προσφορά</button>
+                               
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="product-visual potatoes-variant-3">
+                                <div class="product-icon">🥔</div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-header">
+                                <h3>Κεντρική</h3>
+                                <span class="product-tag">Για φούρνο</span>
+                            </div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Χρώμα σάρκας:</span>
+                                    <span class="spec-value">Κίτρινο</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Άμυλο:</span>
+                                    <span class="spec-value">Μεσαίο</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Υφή:</span>
+                                    <span class="spec-value">Ισορροπημένη</span>
+                                </div>
+                            </div>
+                            <div class="product-packages">
+                                <h4>Διαθέσιμες Συσκευασίες:</h4>
+                                <div class="packages-grid">
+                                    <div class="package-item">
+                                        <span class="package-size">10kg</span>
+                                        <span class="package-type">Σακί</span>
+                                    </div>
+                                    <div class="package-item">
+                                        <span class="package-size">25kg</span>
+                                        <span class="package-type">Σακί</span>
+                                    </div>
+                                    <div class="package-item special">
+                                        <span class="package-size">Χύμα</span>
+                                        <span class="package-type">HORECA</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-primary" onclick="openQuoteModal('Κεντρική')">Ζητήστε Προσφορά</button>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Onions Category -->
+            <div class="product-category" data-category="onions">
+                <div class="category-header">
+                    <div class="category-icon">🧅</div>
+                    <div class="category-info">
+                        <h2>Κρεμμύδια</h2>
+                        <p>Κόκκινα, λευκά και κίτρινα κρεμμύδια με σταθερά μεγέθη και φρεσκάδα</p>
+                        <div class="category-badges">
+                            <span class="badge">Κατηγορία I</span>
+                            <span class="badge">Διαλογή στοχέυσης</span>
+                            <span class="badge">Ιχνηλασιμότητα</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="product-visual onions-variant-1">
+                                <div class="product-icon">🧅</div>
+                            </div>
+                            <div class="product-badges">
+                                <span class="product-badge organic">Βιολογικό</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-header">
+                                <h3>Κόκκινο</h3>
+                                <span class="product-tag">Γλυκύ</span>
+                            </div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Χρήση:</span>
+                                    <span class="spec-value">Σαλάτες, ωμά</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Γεύση:</span>
+                                    <span class="spec-value">Ήπια γλυκιά</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Διάμετρος:</span>
+                                    <span class="spec-value">50–70mm</span>
+                                </div>
+                            </div>
+                            <div class="product-packages">
+                                <h4>Διαθέσιμες Συσκευασίες:</h4>
+                                <div class="packages-grid">
+                                    <div class="package-item">
+                                        <span class="package-size">5kg</span>
+                                        <span class="package-type">Δίχτυ</span>
+                                    </div>
+                                    <div class="package-item">
+                                        <span class="package-size">10kg</span>
+                                        <span class="package-type">Δίχτυ</span>
+                                    </div>
+                                    <div class="package-item special">
+                                        <span class="package-size">Retail</span>
+                                        <span class="package-type">Συσκευασία</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-primary" onclick="openQuoteModal('Κόκκινο Κρεμμύδι')">Ζητήστε Προσφορά</button>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="product-visual onions-variant-2">
+                                <div class="product-icon">🧅</div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-header">
+                                <h3>Λευκό</h3>
+                                <span class="product-tag">Για μαγείρεμα</span>
+                            </div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Χρήση:</span>
+                                    <span class="spec-value">Σάλτσες, σούπες</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Γεύση:</span>
+                                    <span class="spec-value">Έντονη</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Διάμετρος:</span>
+                                    <span class="spec-value">60–80mm</span>
+                                </div>
+                            </div>
+                            <div class="product-packages">
+                                <h4>Διαθέσιμες Συσκευασίες:</h4>
+                                <div class="packages-grid">
+                                    <div class="package-item">
+                                        <span class="package-size">10kg</span>
+                                        <span class="package-type">Δίχτυ</span>
+                                    </div>
+                                    <div class="package-item">
+                                        <span class="package-size">20kg</span>
+                                        <span class="package-type">Δίχτυ</span>
+                                    </div>
+                                    <div class="package-item special">
+                                        <span class="package-size">Χύμα</span>
+                                        <span class="package-type">HORECA</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-primary" onclick="openQuoteModal('Λευκό Κρεμμύδι')">Ζητήστε Προσφορά</button>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card premium">
+                        <div class="product-image">
+                            <div class="product-visual onions-variant-3">
+                                <div class="product-icon">🧅</div>
+                            </div>
+                            <div class="product-badges">
+                                <span class="product-badge premium">Premium</span>
+                                <span class="product-badge organic">Βιολογικό</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-header">
+                                <h3>Κίτρινο</h3>
+                                <span class="product-tag">Κλασικό</span>
+                            </div>
+                            <div class="product-specs">
+                                <div class="spec-item">
+                                    <span class="spec-label">Χρήση:</span>
+                                    <span class="spec-value">Όλες οι χρήσεις</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Γεύση:</span>
+                                    <span class="spec-value">Ισορροπημένη</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Διάμετρος:</span>
+                                    <span class="spec-value">50–80mm</span>
+                                </div>
+                            </div>
+                            <div class="product-packages">
+                                <h4>Διαθέσιμες Συσκευασίες:</h4>
+                                <div class="packages-grid">
+                                    <div class="package-item">
+                                        <span class="package-size">5kg</span>
+                                        <span class="package-type">Δίχτυ</span>
+                                    </div>
+                                    <div class="package-item">
+                                        <span class="package-size">10kg</span>
+                                        <span class="package-type">Δίχτυ</span>
+                                    </div>
+                                    <div class="package-item special">
+                                        <span class="package-size">Private Label</span>
+                                        <span class="package-type">Διαθέσιμο</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-primary" onclick="openQuoteModal('Κίτρινο Κρεμμύδι')">Ζητήστε Προσφορά</button>
+                               
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Guarantee Section -->
+    
+
+    <!-- Quote Modal -->
+    <div class="modal" id="quoteModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeQuoteModal()">&times;</span>
+            <h2>Ζητήστε Προσφορά</h2>
+            <form class="quote-form">
+                <div class="form-group">
+                    <label for="productName">Προϊόν:</label>
+                    <input type="text" id="productName" name="productName" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="quantity">Ποσότητα (kg):</label>
+                    <input type="number" id="quantity" name="quantity" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="packageType">Τύπος Συσκευασίας:</label>
+                    <select id="packageType" name="packageType" required>
+                        <option value="">Επιλέξτε...</option>
+                        <option value="sack">Σακί</option>
+                        <option value="mesh">Δίχτυ</option>
+                        <option value="bulk">Χύμα</option>
+                        <option value="private-label">Private Label</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="company">Εταιρεία:</label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Τηλέφωνο:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Επιπλέον Πληροφορίες:</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Αποστολή Αίτησης</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Comparison Modal -->
+    <div class="modal" id="comparisonModal">
+        <div class="modal-content comparison-content">
+            <span class="close" onclick="closeComparisonModal()">&times;</span>
+            <h2>Σύγκριση Προϊόντων</h2>
+            <div id="comparisonTable"></div>
+            <div class="comparison-actions">
+                <button class="btn btn-primary" onclick="openQuoteModal('Σύγκριση')">Ζητήστε Προσφορά</button>
+                <button class="btn btn-secondary" onclick="clearComparison()">Καθαρισμός</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMzAiIGZpbGw9IiM0QzdDNEUiLz4KPHJlY3QgeD0iNSIgeT0iMzUiIHdpZHRoPSI1MCIgaGVpZ2h0PSIyMCIgcng9IjEwIiBmaWxsPSIjRjVGMUU2Ii8+Cjx0ZXh0IHg9IjMwIiB5PSI0NSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNEI3QzRDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BZ2Vyw6lkaXM8L3RleHQ+Cjx0ZXh0IHg9IjMwIiB5PSI1NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOCIgZmlsbD0iIzRCN0M0QyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RmFtaWx5IEZhcm08L3RleHQ+Cjx0ZXh0IHg9IjMwIiB5PSI2NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNiIgZmlsbD0iIzRCN0M0QyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ZXN0LiAxOTQ3PC90ZXh0Pgo8L3N2Zz4K" alt="Αγερείδης Οικογενειακή Φάρμα" class="logo">
+                            <div class="logo-text">
+                                <h3>Αγερείδης Οικογενειακή Φάρμα</h3>
+                                <p>Φρέσκα τοπικά προϊόντα Βερμίου</p>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Από το 1947, προσφέρουμε φρέσκα, υψηλής ποιότητας πατάτες και κρεμμύδια 
+                            από την καρδιά του Βερμίου. Η παράδοση, η ποιότητα και η εμπιστοσύνη 
+                            είναι οι αξίες που μας καθοδηγούν.
+                        </p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Σύνδεσμοι</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Αρχική</a></li>
+                            <li><a href="products.html">Προϊόντα</a></li>
+                            <li><a href="traceability.html">Ανιχνευσιμότητα</a></li>
+                            <li><a href="certifications.html">Πιστοποιήσεις</a></li>
+                            <li><a href="contact.html">Επικοινωνία</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Προϊόντα</h4>
+                        <ul class="footer-links">
+                            <li><a href="products.html">Πατάτες</a></li>
+                            <li><a href="products.html">Κρεμμύδια</a></li>
+                            <li><a href="products.html">Βιολογικά Προϊόντα</a></li>
+                            <li><a href="products.html">Τοπικά Προϊόντα</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Επικοινωνία</h4>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span>
+                                <span>Βέρμιο, Κοζάνη, Ελλάδα</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📞</span>
+                                <span>+30 2461 123456</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <span>info@ageridis-farm.gr</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">🕒</span>
+                                <span>Δευ-Παρ: 8:00-18:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Αγερείδης Οικογενειακή Φάρμα. Όλα τα δικαιώματα διατηρούνται.</p>
+                    <div class="footer-legal">
+                        <a href="#">Όροι Χρήσης</a>
+                        <a href="#">Πολιτική Απορρήτου</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Product filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterTabs = document.querySelectorAll('.filter-tab');
+            const productCategories = document.querySelectorAll('.product-category');
+
+            filterTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const category = this.getAttribute('data-category');
+                    
+                    // Update active tab
+                    filterTabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Show/hide categories
+                    productCategories.forEach(cat => {
+                        if (category === 'all' || cat.getAttribute('data-category') === category) {
+                            cat.style.display = 'block';
+                            cat.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        } else {
+                            cat.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+
+        // Quote modal functionality
+        function openQuoteModal(productName) {
+            document.getElementById('productName').value = productName;
+            document.getElementById('quoteModal').style.display = 'block';
+        }
+
+        function closeQuoteModal() {
+            document.getElementById('quoteModal').style.display = 'none';
+        }
+
+        // Comparison functionality
+        let comparisonItems = [];
+
+        function addToComparison(productName) {
+            if (!comparisonItems.includes(productName)) {
+                comparisonItems.push(productName);
+                updateComparisonModal();
+            }
+        }
+
+        function updateComparisonModal() {
+            const modal = document.getElementById('comparisonModal');
+            const table = document.getElementById('comparisonTable');
+            
+            if (comparisonItems.length > 0) {
+                modal.style.display = 'block';
+                
+                // Simple comparison table (you can expand this)
+                table.innerHTML = `
+                    <div class="comparison-items">
+                        ${comparisonItems.map(item => `
+                            <div class="comparison-item">
+                                <h4>${item}</h4>
+                                <button onclick="removeFromComparison('${item}')">Αφαίρεση</button>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            }
+        }
+
+        function removeFromComparison(productName) {
+            comparisonItems = comparisonItems.filter(item => item !== productName);
+            updateComparisonModal();
+        }
+
+        function clearComparison() {
+            comparisonItems = [];
+            closeComparisonModal();
+        }
+
+        function closeComparisonModal() {
+            document.getElementById('comparisonModal').style.display = 'none';
+        }
+
+        // Close modals when clicking outside
+        window.onclick = function(event) {
+            const quoteModal = document.getElementById('quoteModal');
+            const comparisonModal = document.getElementById('comparisonModal');
+            
+            if (event.target === quoteModal) {
+                closeQuoteModal();
+            }
+            if (event.target === comparisonModal) {
+                closeComparisonModal();
+            }
+        }
+
+        // Form submission
+        document.querySelector('.quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Η αίτησή σας στάλθηκε επιτυχώς! Θα επικοινωνήσουμε μαζί σας σύντομα.');
+            closeQuoteModal();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ιχνηλασιμότητα - Αγερείδης Οικογενειακή Φάρμα</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="./images/540790802_1535591407849912_5154522131810460954_n-removebg-preview.png" class="logo">
+                </a>
+                <span class="logo-text">Αγερείδης Οικογενειακή Φάρμα</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Αρχική</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">Προϊόντα</a>
+                </li>
+                <li class="nav-item">
+                    <a href="traceability.html" class="nav-link active">Ιχνηλασιμότητα</a>
+                </li>
+                <li class="nav-item">
+                    <a href="certifications.html" class="nav-link">Πιστοποιήσεις</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link">Γκαλερί</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Επικοινωνία</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="traceability-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Ιχνηλασιμότητα</h1>
+                    <p class="hero-subtitle">Από το χωράφι στο τραπέζι σας</p>
+                    <p class="hero-description">
+                        Κάθε προϊόν μας φέρει έναν μοναδικό κωδικό που σας επιτρέπει να ακολουθήσετε 
+                        το ταξίδι του από τη σπορά μέχρι την παράδοση. Διαφάνεια, ποιότητα και εμπιστοσύνη 
+                        σε κάθε βήμα της διαδικασίας.
+                    </p>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-container">
+                        <div class="hero-image">
+                            <i class="fas fa-seedling"></i>
+                            <h3>Φυσική Παραγωγή</h3>
+                            <p>Κάθε προϊόν ακολουθεί την πλήρη διαδικασία από τη φύτευση μέχρι την παράδοση</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Overview -->
+    <section class="process-overview">
+        <div class="container">
+            <div class="section-header">
+                <h2>Η Διαδικασία Παραγωγής</h2>
+                <p>Κάθε βήμα της παραγωγής είναι καταγεγραμμένο και ανιχνεύσιμο</p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="timeline-item" data-step="1">
+                    <div class="timeline-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="step-number">01</div>
+                        <h3>Φύτευση</h3>
+                        <p>Επιλογή καλύτερων σπόρων και φύτευση με προσοχή</p>
+                        <div class="step-details">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>Μάρτιος 2024</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Χωράφι Α, Βέρμιο</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Πιστοποιημένοι βιολογικοί σπόροι</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-step="2">
+                    <div class="timeline-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="step-number">02</div>
+                        <h3>Καλλιέργεια</h3>
+                        <p>Φυσική καλλιέργεια χωρίς χημικά προϊόντα</p>
+                        <div class="step-details">
+                            <div class="detail-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Μάρτιος - Αύγουστος</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tint"></i>
+                                <span>Φυσικό πότισμα και χειροκίνητο ξεχορτάρισμα</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Εβδομαδιαίοι ελέγχοι ποιότητας</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-step="3">
+                    <div class="timeline-icon">
+                        <i class="fas fa-harvest"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="step-number">03</div>
+                        <h3>Συγκομιδή</h3>
+                        <p>Συγκομιδή στο σωστό χρόνο ωρίμανσης</p>
+                        <div class="step-details">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar-check"></i>
+                                <span>Αύγουστος 2024</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-hands"></i>
+                                <span>Χειροκίνητη συγκομιδή</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>Επιλογή μόνο των καλύτερων προϊόντων</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-step="4">
+                    <div class="timeline-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="step-number">04</div>
+                        <h3>Συσκευασία</h3>
+                        <p>Συσκευασία σε ειδικά κουτιά με ετικέτες ανιχνευσιμότητας</p>
+                        <div class="step-details">
+                            <div class="detail-item">
+                                <i class="fas fa-box-open"></i>
+                                <span>Συσκευασία σε ειδικά κουτιά</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tag"></i>
+                                <span>Κωδικός ανιχνευσιμότητας</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-snowflake"></i>
+                                <span>Ψυχρό και ξηρό περιβάλλον</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-step="5">
+                    <div class="timeline-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="step-number">05</div>
+                        <h3>Παράδοση</h3>
+                        <p>Γρήγορη και ασφαλής παράδοση στους πελάτες</p>
+                        <div class="step-details">
+                            <div class="detail-item">
+                                <i class="fas fa-shipping-fast"></i>
+                                <span>Ψυχρό τρένο παράδοσης</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-stopwatch"></i>
+                                <span>24-48 ώρες παράδοση</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Εγγύηση φρεσκάδας και ποιότητας</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="traceability-benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Γιατί η Ιχνηλασιμότητα;</h2>
+                <p>Η διαφάνεια και η ποιότητα είναι οι βασικές αρχές μας</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Πλήρης Διαφάνεια</h3>
+                    <p>Βλέπετε ακριβώς τι συμβαίνει σε κάθε βήμα της παραγωγής</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Εγγύηση Ποιότητας</h3>
+                    <p>Κάθε προϊόν περνάει αυστηρούς ελέγχους ποιότητας</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Ασφάλεια Τροφίμων</h3>
+                    <p>Πλήρης καταγραφή για τη διασφάλιση της ασφάλειας</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Εμπιστοσύνη</h3>
+                    <p>Δημιουργούμε εμπιστοσύνη μέσω της διαφάνειας</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Συμμόρφωση</h3>
+                    <p>Ανταποκρινόμαστε σε όλους τους ευρωπαϊκούς κανονισμούς</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Συνεχής Βελτίωση</h3>
+                    <p>Χρησιμοποιούμε τα δεδομένα για συνεχή βελτίωση</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMzAiIGZpbGw9IiM0QzdDNEUiLz4KPHJlY3QgeD0iNSIgeT0iMzUiIHdpZHRoPSI1MCIgaGVpZ2h0PSIyMCIgcng9IjEwIiBmaWxsPSIjRjVGMUU2Ii8+Cjx0ZXh0IHg9IjMwIiB5PSI0NSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNEI3QzRDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BZ2Vyw6lkaXM8L3RleHQ+Cjx0ZXh0IHg9IjMwIiB5PSI1NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOCIgZmlsbD0iIzRCN0M0QyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RmFtaWx5IEZhcm08L3RleHQ+Cjx0ZXh0IHg9IjMwIiB5PSI2NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNiIgZmlsbD0iIzRCN0M0QyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ZXN0LiAxOTQ3PC90ZXh0Pgo8L3N2Zz4K" alt="Αγερείδης Οικογενειακή Φάρμα" class="logo">
+                            <div class="logo-text">
+                                <h3>Αγερείδης Οικογενειακή Φάρμα</h3>
+                                <p>Φρέσκα τοπικά προϊόντα Βερμίου</p>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Από το 1947, προσφέρουμε φρέσκα, υψηλής ποιότητας πατάτες και κρεμμύδια 
+                            από την καρδιά του Βερμίου. Η παράδοση, η ποιότητα και η εμπιστοσύνη 
+                            είναι οι αξίες που μας καθοδηγούν.
+                        </p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Σύνδεσμοι</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Αρχική</a></li>
+                            <li><a href="products.html">Προϊόντα</a></li>
+                            <li><a href="traceability.html">Ιχνηλασιμότητα</a></li>
+                            <li><a href="certifications.html">Πιστοποιήσεις</a></li>
+                            <li><a href="contact.html">Επικοινωνία</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Προϊόντα</h4>
+                        <ul class="footer-links">
+                            <li><a href="products.html">Πατάτες</a></li>
+                            <li><a href="products.html">Κρεμμύδια</a></li>
+                            <li><a href="products.html">Βιολογικά Προϊόντα</a></li>
+                            <li><a href="products.html">Τοπικά Προϊόντα</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Επικοινωνία</h4>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span>
+                                <span>Βέρμιο, Κοζάνη, Ελλάδα</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📞</span>
+                                <span>+30 2461 123456</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <span>info@ageridis-farm.gr</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">🕒</span>
+                                <span>Δευ-Παρ: 8:00-18:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Αγερείδης Οικογενειακή Φάρμα. Όλα τα δικαιώματα διατηρούνται.</p>
+                    <div class="footer-legal">
+                        <a href="#">Όροι Χρήσης</a>
+                        <a href="#">Πολιτική Απορρήτου</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Animate timeline items on scroll
+        function animateTimelineItems() {
+            const items = document.querySelectorAll('.timeline-item');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            items.forEach(item => observer.observe(item));
+        }
+        
+        // Initialize animations when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            animateTimelineItems();
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
